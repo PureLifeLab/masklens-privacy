@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>MaskLens 支持 | MaskLens Support</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 800px; margin: 0 auto; padding: 2rem 1.5rem; line-height: 1.7; color: #1d1d1f; -webkit-text-size-adjust: 100%; }
+    h1 { font-size: 1.8rem; margin: 1.5rem 0 0.6rem; color: #1d1d1f; text-align: center; font-weight: 600; }
+    h2 { font-size: 1.3rem; margin: 0 0 1.5rem; color: #6e6e73; text-align: center; font-weight: 400; }
+    h3 { font-size: 1.2rem; margin: 2rem 0 0.6rem; color: #1d1d1f; border-left: 3px solid #E9502E; padding-left: 0.8rem; font-weight: 600; }
+    p { margin: 0.7rem 0; font-size: 1rem; }
+    ul, ol { padding-left: 1.8rem; margin: 0.7rem 0; }
+    li { margin: 0.5rem 0; font-size: 1rem; }
+    h4 { font-size: 1.05rem; margin: 1.2rem 0 0.3rem; color: #1d1d1f; font-weight: 600; }
+    .en { color: #6e6e73; }
+    .contact { margin-top: 2rem; padding: 1.2rem 1.4rem; background: #FBE6DE; border-radius: 14px; }
+    .contact p { margin: 0.3rem 0; }
+    .footer { font-size: 0.9rem; color: #6e6e73; text-align: center; margin-top: 2rem; padding-top: 1rem; border-top: 1px solid #e6e6e6; }
+    a { color: #E9502E; }
+    @media (prefers-color-scheme: dark) {
+      body { color: #f5f5f7; background-color: #111214; }
+      h1, h3, h4 { color: #f5f5f7; }
+      h2, .en, .footer { color: #a1a1a6; }
+      .contact { background: #3A2019; }
+      .contact, .footer { border-color: #2e2f35; }
+      a { color: #FF6A45; }
+    }
+  </style>
+</head>
+<body>
+  <h1>MaskLens 支持</h1>
+  <h2>MaskLens Support · 本地脱敏相机</h2>
+
+  <p>MaskLens 是一款完全在本机运行的照片与视频脱敏工具：自动识别人脸、车牌与文字，打上马赛克、模糊或黑块，导出时清除 EXIF，全程不上传。</p>
+  <p class="en">MaskLens is an entirely on-device photo and video redaction tool: it detects faces, license plates and text, masks them with mosaic, blur or blackout, removes EXIF on export, and never uploads anything.</p>
+
+  <h3>常见问题</h3>
+
+  <h4>1. 会把我的照片或视频传到服务器吗？</h4>
+  <p>不会。MaskLens 不包含任何网络请求代码，没有账号、没有广告、没有统计或第三方 SDK。识别、打码、导出全部在你的 iPhone 上完成。</p>
+  <p class="en">No. MaskLens contains no networking code — no account, no ads, no analytics or third-party SDKs. Detection, masking and export all happen on your iPhone.</p>
+
+  <h4>2. 为什么某张人脸、车牌或文字没有识别出来？</h4>
+  <p>检测使用 Apple Vision 在本机完成，受拍摄角度、光线、遮挡、分辨率影响，可能存在漏检，尤其是倾斜或模糊的车牌。当前版本不支持手动加框，导出前请查看预览里是否出现了对应的框。未检测到区域的照片导出时仍会清除 EXIF。</p>
+  <p class="en">Detection runs on-device via Apple Vision and can miss items due to angle, lighting, occlusion or resolution — tilted or blurry plates are the usual culprits. Manual boxes are not supported in this version, so please check the preview boxes before exporting. Photos with no detected regions still have their EXIF removed on export.</p>
+
+  <h4>3. 导出的文件还带位置信息吗？</h4>
+  <p>不带。导出的照片会移除位置、拍摄时间、设备、镜头等 EXIF 信息，并清理 JPEG 文件中的元数据段；导出的视频重新编码并保留原声，不携带源文件的拍摄位置、时间与设备信息。保存后可到相册查看文件「详细信息」自行验证。</p>
+  <p class="en">No. Exported photos carry no location, capture time, device or lens EXIF — metadata segments are stripped from the JPEG file itself. Exported videos are re-encoded with the original audio and carry no source location, date or device metadata. You can verify via the file's info in your photo library after saving.</p>
+
+  <h4>4. 免费版有哪些限制？</h4>
+  <ul>
+    <li>每天 3 张照片（最长边 2048 像素）</li>
+    <li>每天 1 条短视频（≤ 15 秒、最高 1080p）</li>
+    <li>每次只能处理 1 张照片或 1 条视频</li>
+  </ul>
+  <p>免费额度每天按本地日历日自动重置。升级 MaskLens Pro 后可批量处理（一次最多 30 张照片 / 10 条视频）、不限视频时长、支持 4K 导出且不限次数。</p>
+  <p class="en">Free tier: 3 photos per day (up to 2048 px) and 1 short video per day (up to 15 seconds, 1080p), one item per run. Allowances reset daily by local calendar day. MaskLens Pro unlocks batches of up to 30 photos or 10 videos, unlimited video length, 4K export and unlimited daily use.</p>
+
+  <h4>5. 如何恢复购买？</h4>
+  <p>请确认当前登录 App Store 的 Apple ID 与购买时一致，然后打开 MaskLens 首页 → 右上角齿轮进「设置」→ 点「恢复购买」；也可以在付费墙底部点「恢复购买」。</p>
+  <p class="en">Make sure the App Store Apple ID matches the one used for purchase. Then open MaskLens → tap the gear at the top right → "Restore purchases"; you can also use "Restore purchases" at the bottom of the paywall.</p>
+
+  <h4>6. 如何取消订阅？</h4>
+  <p>订阅由 Apple 管理。打开 iOS「设置」→ 点顶部的你的名字 →「订阅」→ 选择 MaskLens 对应的订阅 →「取消订阅」。也可以在 MaskLens「设置」里点「管理订阅」跳转。取消后当前周期结束前仍可使用已解锁功能；终身买断为一次性付费，不会自动续订。</p>
+  <p class="en">Subscriptions are managed by Apple. Open iOS "Settings" → tap your name → "Subscriptions" → choose MaskLens → "Cancel Subscription". You can also tap "Manage subscription" in MaskLens's Settings. Access continues until the end of the current period. The lifetime purchase is one-time and never renews.</p>
+
+  <h4>7. 视频处理需要多久？</h4>
+  <p>视频会逐帧检测并重新编码，耗时取决于视频长度、分辨率与机型。处理中会显示进度，并可随时点「取消处理」。4K 长视频耗时明显更长（需要 Pro）。</p>
+  <p class="en">Videos are processed frame by frame and re-encoded; duration depends on length, resolution and device. Progress is shown and you can tap "Cancel" at any time. Long 4K videos take noticeably longer (Pro required).</p>
+
+  <h4>8. 支持哪些设备与系统？</h4>
+  <p>需要 iOS 17.0 或更高版本的 iPhone，界面支持简体中文与英文，跟随系统语言。安全相机需要真机摄像头，模拟器不可用。</p>
+  <p class="en">Requires an iPhone running iOS 17.0 or later. The interface supports Simplified Chinese and English, following your system language. The Safe Camera needs a physical camera and is unavailable in the Simulator.</p>
+
+  <h4>9. 处理时产生的临时文件怎么处理？</h4>
+  <p>中间文件存放在应用沙盒的临时目录，处理结束或离开对应页面后自动清理；删除应用会清除所有本地数据（偏好、额度计数、订阅缓存）。</p>
+  <p class="en">Intermediate files live in the app's temporary sandbox directory and are cleared after processing or when you leave the page. Deleting the App removes all local data (preferences, quota counters, subscription cache).</p>
+
+  <div class="contact">
+    <p><strong>还需要帮助？</strong>请发邮件给我们，并尽量说明 iPhone 机型、iOS 版本、操作步骤与遇到的问题。</p>
+    <p class="en"><strong>Need more help?</strong> Email us with your iPhone model, iOS version, steps to reproduce and what went wrong.</p>
+    <p><strong>邮箱 / Email：</strong><a href="mailto:675950500@qq.com">675950500@qq.com</a></p>
+  </div>
+
+  <p class="footer">
+    <a href="privacy-policy.html">隐私政策 / Privacy Policy</a> ·
+    <a href="terms.html">服务条款 / Terms of Use</a> ·
+    <a href="index.html">MaskLens</a><br>
+    © 2026 PureLifeLab. All rights reserved.
+  </p>
+</body>
+</html>
